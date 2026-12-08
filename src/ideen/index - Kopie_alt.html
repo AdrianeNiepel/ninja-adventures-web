@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <title>Ninja Adventures - Multipassionen leben</title>
+  <meta name="description" content="Du willst deine Vielseitigkeit leben und deine Ninja-Power entdecken?"/>
+  
+
+  <!-- mobile responsive meta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"> -->
+
+  <!-- ** Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="/plugins/bootstrap/bootstrap.min.css">
+  <!-- slick slider -->
+  <link rel="stylesheet" href="/plugins/slick/slick.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="/plugins/themify-icons/themify-icons.css">
+  <!-- animation css -->
+  <link rel="stylesheet" href="/plugins/animate/animate.css">
+  <!-- aos -->
+  <link rel="stylesheet" href="/plugins/aos/aos.css">
+  <!-- venobox popup -->
+  <link rel="stylesheet" href="/plugins/venobox/venobox.css">
+
+  <!-- Main Stylesheet -->
+  <link href="/css/style.css" rel="stylesheet">
+  <style>
+    /* Skip-Link sichtbar, wenn fokussiert */
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      z-index: 9999;
+      padding: .75rem 1rem;
+      background: #fff;
+      color: #000;
+      border: 2px solid currentColor;
+    }
+    .skip-link:focus {
+      left: .75rem;
+      top: .75rem;
+    }
+
+    /* Fokus sichtbar lassen (falls Theme ihn entfernt) */
+    :focus {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+    :focus:not(:focus-visible) {
+      outline: none;
+    }
+    :focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    /* Reduce motion */
+    @media (prefers-reduced-motion: reduce) {
+      html:focus-within { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Screenreader-only helper */
+    .sr-only {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+  </style>
+
+  <!--Favicon-->
+  <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+  <link rel="icon" href="/images/favicon.png" type="image/x-icon">
+
+  <!--Cookie Banner-->
+  <!-- <link rel="preconnect" href="//app.eu.usercentrics.eu">
+<link rel="preconnect" href="//api.eu.usercentrics.eu">
+<link rel="preconnect" href="//sdp.eu.usercentrics.eu">
+<link rel="preload" href="//app.eu.usercentrics.eu/browser-ui/latest/loader.js" as="script">
+<link rel="preload" href="//sdp.eu.usercentrics.eu/latest/uc-block.bundle.js" as="script"> -->
+  <script id="usercentrics-cmp" async data-eu-mode="true" data-settings-id="TodeXqsbp" src="https://app.eu.usercentrics.eu/browser-ui/latest/loader.js"></script>
+  <script type="application/javascript" src="https://sdp.eu.usercentrics.eu/latest/uc-block.bundle.js"></script>
+  <!-- <meta data-privacy-proxy-server="https://privacy-proxy-server.usercentrics.eu">
+<script type="application/javascript" src="https://privacy-proxy.usercentrics.eu/latest/uc-block.bundle.js"></script> -->
+
+
+
+
+  <!-- Global site tag (gtag.js) - Google    -->
+ <script type="text/plain" data-usercentrics="Google Analytics 4" async src="https://www.googletagmanager.com/gtag/js?id=G-GLNHKGE6K6"></script>
+<script type="text/plain" data-usercentrics="Google Analytics 4">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-GLNHKGE6K6');
+</script> 
+
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+  <!-- preloader start -->
+  <!-- <div class="preloader">
+    <img src="images/preloader.gif" alt="preloader">
+  </div> -->
+  <!-- preloader end -->
+
+<!-- header -->
+<header class="fixed-top header">
+ 
+  <!-- navbar -->
+  <div class="navigation w-100">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <a class="navbar-brand" href="/"><img width="300px" src="/images/logo.png" alt="logo"></a>
+        <button class="navbar-toggler rounded-0" type="button" data-toggle="collapse" data-target="#navigation"
+          aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navigation">
+          <ul class="navbar-nav ml-auto text-center">
+            <li class="nav-item ">
+              <a class="nav-link" href="/">Home</a>
+            </li> 
+            <li class="nav-item dropdown view ">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+                aria-haspopup="true" aria-expanded="false">
+                 Angebote
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <a class="dropdown-item" title="Multitalente fördern im Unternehmen" rel="noopener" href="/business/">Business Ninjas</a>
+                <hr> 
+                <a class="dropdown-item" title="Vielseitig leben mit allen Ideen" rel="noopener" active href="/ideen/">Ideen Ninjas </a>
+                
+                <!-- <a class="dropdown-item" href="https://kurse.ninjaadventures.de">-> Fitnessstudio für Multipassionierte</a>  -->
+                <!-- <a class="dropdown-item" href="../multipassioncommunity/">-> Multipassion Community</a>  -->
+                <a class="dropdown-item" href="https://kurse.ninjaadventures.de/ng/SUcufcdoCIDBKGOLQK6W7D">-> Kurs kostenlos: Was ist Multipassion?</a> 
+                 <a class="dropdown-item" href="/karten/werteadventurebasis/wertereise-karten.html">-> Kurs - Finde deine Mission</a>
+                 <a class="dropdown-item" href="/projektgarten/">-> Dein Projektgarten</a>
+                 <a class="dropdown-item" href="#multipassionstudie">-> Multipassion Studie</a> 
+                 <!-- <a class="dropdown-item" title="Kurs Erwecke den Ninja in dir" rel="noopener" href="kurs_erwecke_den_ninja_in_dir.html">Kurs: Erwecke den Ninja in dir</a> -->
+                 <!-- <a class="dropdown-item" title="Kurs Erwecke den Ninja in dir" target="_blank" rel="noopener" href="https://www.erwecke-den-ninja-in-dir.de/">Kurs: Erwecke den Ninja in dir</a> -->
+                 <hr>
+               
+                <a class="dropdown-item" title="Multipassion in der Familie leben" rel="noopener"  href="/family/">Family Ninjas </a>
+                  <!-- <a class="dropdown-item" title="Family" rel="noopener" href="../family/empfehlungen-kinder-staerken.html">-> Kinder stärken Produkte</a>
+                <a class="dropdown-item" title="Family" rel="noopener" href="../family/aktuelle-events.html">-> Aktuelle Events</a>
+                <a class="dropdown-item" title="Family" rel="noopener" href="../family/kindergeburtstage.html">-> Kindergeburtstage</a>
+                <a class="dropdown-item" title="Family" rel="noopener" href="../family/mom-load.html">-> Mom Load</a>
+                <a class="dropdown-item" title="Family" rel="noopener" href="../family/index.html#schule">-> Schulformate</a> -->
+                
+                <!-- <hr> -->
+                <!-- <a class="dropdown-item" rel="noopener" title="Ninja Adventures Shop" target="_blank" href="https://ninjaadventures.myspreadshop.de/">Shop</a> -->
+
+
+              </div>
+            </li>
+             <li class="nav-item dropdown view ">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+                aria-haspopup="true" aria-expanded="false">
+                 Projekte
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+               <a class="dropdown-item" title="Dein Projektgarten" target="_blank" rel="noopener"  href="/projektgarten/">Dein Projektgarten </a>
+                    <hr>
+                    <a class="dropdown-item" title="Bee Agile Game Train the Trainer" target="_blank" rel="noopener"  href="/beeagilegame/">Bee Agile Game Train the Trainer</a>
+                    <hr>
+                 <a class="dropdown-item" title="Hausliebe" rel="noopener"  href="/hausliebe/">Hausliebe </a>
+                    <hr>
+
+                 <a class="dropdown-item" title="Wohnzimmerunikate" rel="noopener"  href="/wohnzimmerunikate/">Wohnzimmerunikate </a>
+                  <hr>
+                <a class="dropdown-item" rel="noopener" title="Ninja Adventures Shop" target="_blank" href="https://ninjaadventures.myspreadshop.de/">Druck-Shop</a>
+              </div>
+            </li>
+            
+            <li class="nav-item @@blog">
+              <a class="nav-link" title="Blog" href="/blog/">Blog</a>
+            </li>
+            
+            
+            
+            <li class="nav-item ">
+              <a class="nav-link" title="Über Ninja Adventures" href="/about/">Über</a>
+            </li>
+           
+           
+            <!-- <li class="nav-item @@events">
+              <a class="nav-link" href="events.html">EVENTS</a>
+            </li> 
+            <li class="nav-item @@blog">
+              <a class="nav-link" href="blog/">BLOG</a>
+            </li>
+            <li class="nav-item dropdown view">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+                aria-haspopup="true" aria-expanded="false">
+                Pages
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <a class="dropdown-item" href="teacher.html">Teacher</a>
+                <a class="dropdown-item" href="teacher-single.html">Teacher Single</a>
+                <a class="dropdown-item" href="notice.html">Notice</a>
+                <a class="dropdown-item" href="notice-single.html">Notice Details</a>
+                <a class="dropdown-item" href="research.html">Research</a>
+                <a class="dropdown-item" href="scholarship.html">Scholarship</a>
+                <a class="dropdown-item" href="course-single.html">Course Details</a>
+                <a class="dropdown-item" href="event-single.html">Event Details</a>
+                <a class="dropdown-item" href="blog-single.html">Blog Details</a>
+              </div>
+            </li>-->
+            <li class="nav-item @@kontakt">
+              <a class="nav-link" href="/kontakt.html">Kontakt</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main-content">
+<!-- /header -->
+
+
+<!-- page title -->
+<section class="page-title-section  bg-cover" data-background="/images/ideenninja/banner.webp">
+<!-- <section class="page-title-section overlay" > -->
+
+<!-- </section>data-background="../images/backgrounds/ /page-title.jpg"> -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8">
+        <h1 class="text-white font-secondary">Werde Ideen Ninja!</h1>
+        
+        <div >
+          <p class="text-white ">Menschen mit vielen Passionen denken und arbeiten anders.</p>
+          <p class="text-white ">Aus dem Grund brauchen wir auch andere Tools und Ansätze für ganz "alltägliche" Herausforderungen! Hier findest du ein paar Möglichkeiten, die dich in deiner Vielseitigkeit unterstützen!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /page title -->
+
+  
+<!-- about us -->
+<section class="section bg-white" >
+  <div class="container">
+    <div class="row">
+      <div class="col-12"> <h2 class="mb-0 text-mr-3">Du willst in das Thema "multipassioniert leben" einsteigen?  </h2> 
+        <div class="d-flex align-items-center section-title justify-content-between">
+          <!-- <div class="border-top w-100 border-primary d-none d-sm-block"></div> -->
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-top">
+      
+    
+
+      <div class="col-md-3 order-1 order-md-1 ">
+         <a href="https://kurse.ninjaadventures.de/ng/SUcufcdoCIDBKGOLQK6W7D" target="_blank" title="Vielseitige Menschen " >
+         
+        <img class="img-fluid w-100" src="/images/ideenninja/multipassion_startkurs.png" alt="Startkurs Multipassion"> </a></br></br></br>
+
+
+      </div>
+      <div class="col-md-9 order-2 order-md-2 ">
+       <p>
+        <h3>Hol dir kostenlos den Einstiegskurs, was multipassioniert sein wirklich bedeutet!</h3></br> </br> 
+         </br> 
+        Inklusive Selbsttest und vielen Tipps, wie du mit deiner Vielseitigkeit umgehen kannst!</br></br>
+        Denn eines steht fest:</br> 
+         Vielseitigkeit ist ein Zukunftsskill und wenn du weißt, wie du ihn nutzen kannst, hat das für dich viele Vorteile in Zukunft.
+        Sowohl auf dem Arbeitsmarkt, als auch in deiner persönlichen Zufriedenheit!
+            </br></br>
+          <a href="https://kurse.ninjaadventures.de/ng/SUcufcdoCIDBKGOLQK6W7D" target="_blank" title="Vielseitige Menschen " class="btn btn-sm-xs btn-dark ">kostenlos einsteigen</a>
+          </br></br>
+          Der Kurs ist Teil des "Fitnessstudios für Multipassionierte"! </br>
+          Du kannst kostenlos teilnehmen und stöbern!</br></br>
+          Hier findest du demnächst mehr Kurse, Austausch und mehr rund um Selbstwert, Klarheit über deine Talente, Umsetzen und dran bleiben! Alles ganz speziell für Multipassionierte!</br>
+</br></br>
+         <!-- <h4>Du willst nicht in den Kurs, sondern durch die Vordertür ins Fitnessstudio eintreten?</h4></br>
+         Kein Problem, dann hier entlang. Einfach registrieren und loslegen! </br></br>
+         Offizielle Eröffnung ist Anfang August und dann wachsen wir gemeinsam, du kannst aber jetzt schon eintreten!  </br></br>
+       <a href="https://kurse.ninjaadventures.de/" target="_blank" title="Multipassionierte Menschen " class="btn btn-sm-xs btn-dark ">Fitnessstudio für Multipassionierte</a> -->
+        </p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+<!-- /about us -->
+
+ 
+<!-- about us -->
+<section class="section bg-gray" >
+  <div class="container">
+    <div class="row">
+      <div class="col-12"> <h2 class="mb-0 text-mr-3">Du willst deine Werte und deine Mission finden?  </h2> 
+        <div class="d-flex align-items-center section-title justify-content-between">
+          <!-- <div class="border-top w-100 border-primary d-none d-sm-block"></div> -->
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-top">
+      
+    
+
+      <div class="col-md-3 order-1 order-md-1 ">
+         <a href="/karten/werteadventurebasis/wertereise-karten.html" title="Kartenset Kurs" >
+         
+        <img class="img-fluid w-100" src="/karten/werteadventurebasis/ninja_mission_valentinstag.jpg" alt="Mission Werte Kartenset"> </a></br></br></br>
+
+
+      </div>
+      <div class="col-md-9 order-2 order-md-2 ">
+       <p>
+        <h3>Hol dir deinen Kurs im Kartenformat, um deine Werte und deine Mission zu finden</h3><br>
+         <h4>🧭 Finde deine Ninja Mission – was ist das?</h4>
+         Ein kreatives Wertekarten-Set für Einzelpersonen, das dich Schritt für Schritt dabei unterstützt, deine eigenen Werte zu entdecken und daraus eine persönliche Mission zu entwickeln. </br><br>
+Die Karten enthalten keine vorgegebenen Werte, sondern eine geführte Anleitung mit kreativen und imaginativen Elementen.  </br><br>
+In Kombination mit digitalem Zusatzmaterial (u. a. Werteliste, Audio-Imaginationsreise, Beispiele) entsteht ein persönlicher Werte-Kompass und ein visuelles Bild deiner Mission – greifbar, individuell und jederzeit wiederholbar. </br>
+        <br>Inklusive Zusatz Materialien, wie Imaginationsreise und einem 60min 1:1 Reflexionscoaching!</br></br>
+        <a href="/karten/werteadventurebasis/wertereise-karten.html" title="Werte Mission finden" class="btn btn-sm-xs btn-dark ">Kartenset anschauen</a>
+          </br></br>
+        <h4>Das Besondere für Multipassionierte:</h4> <br>
+        <ul class="list-styled">
+          <li>  Dieses Tool lässt alles zu, was da ist.</li><br>
+<li>Es schreibt dir keine Rolle, kein Ziel und keine „eine richtige Richtung“ vor.</li>
+
+<li>Es gibt keine festen Kategorien, in die du dich pressen musst.</li>
+<li>Widersprüche, Vielfalt und unterschiedliche Lebensbereiche dürfen nebeneinander bestehen.</li>
+<li>Deine Werte entstehen aus dir heraus, nicht aus einer vorgegebenen Liste.</li>
+<li>Die Mission wird bildlich und flexibel entwickelt – nicht als starres Ziel, sondern als stimmiges Gesamtbild.</li>
+
+<li>Das Set kann jederzeit neu genutzt werden, wenn sich Interessen, Schwerpunkte oder Lebensphasen verändern.</li>
+
+<li>Statt Reduktion auf „eine Leidenschaft“ entsteht ein innerer Kompass, der Vielfalt verbindet, Orientierung gibt und Entscheidungen leichter macht – ohne dich einzuengen.</li>
+        <!-- Vielseitigkeit ist ein Zukunftsskill und wenn du weißt, wie du ihn nutzen kannst, hat das für dich viele Vorteile in Zukunft.
+        Sowohl auf dem Arbeitsmarkt, als auch in deiner persönlichen Zufriedenheit!
+            </br></br>
+          <a href="https://kurse.ninjaadventures.de/ng/SUcufcdoCIDBKGOLQK6W7D" target="_blank" title="Vielseitige Menschen " class="btn btn-sm-xs btn-dark ">kostenlos einsteigen</a>
+          </br></br>
+          Der Kurs ist Teil des "Fitnessstudios für Multipassionierte"! </br>
+          Du kannst kostenlos teilnehmen und stöbern!</br></br>
+          Hier findest du demnächst mehr Kurse, Austausch und mehr rund um Selbstwert, Klarheit über deine Talente, Umsetzen und dran bleiben! Alles ganz speziell für Multipassionierte!</br> -->
+</br></br>
+         <!-- <h4>Du willst nicht in den Kurs, sondern durch die Vordertür ins Fitnessstudio eintreten?</h4></br>
+         Kein Problem, dann hier entlang. Einfach registrieren und loslegen! </br></br>
+         Offizielle Eröffnung ist Anfang August und dann wachsen wir gemeinsam, du kannst aber jetzt schon eintreten!  </br></br>
+       <a href="https://kurse.ninjaadventures.de/" target="_blank" title="Multipassionierte Menschen " class="btn btn-sm-xs btn-dark ">Fitnessstudio für Multipassionierte</a> -->
+        </p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+<!-- /about us -->
+
+
+<!-- about us -->
+<section class="section bg-white" >
+  <div class="container">
+    <div class="row">
+      <div class="col-12"> <h2 class="mb-0 text-mr-3">Du willst dich strategisch ausrichten und deine vielen Projekte priorisieren?  </h2> 
+        <div class="d-flex align-items-center section-title justify-content-between">
+          <!-- <div class="border-top w-100 border-primary d-none d-sm-block"></div> -->
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-top">
+      
+    
+
+      <div class="col-md-3 order-1 order-md-1 ">
+         <a href="/projektgarten/" title="Projektgarten" >
+         
+        <img class="img-fluid w-100" src="/images/projektgarten/einblick1.jpg" alt="Projektgarten"> </a></br></br></br>
+
+
+      </div>
+      <div class="col-md-9 order-2 order-md-2 ">
+       <p>
+        <h3>Hol dir dein Playbook oder gleich das ganze Original-Material mit Board und Magneten!</h3></br> </br> 
+         <br> 
+         <h4>🌱 Projektgarten – was ist das?</h4>
+<br> 
+<p>Der Projektgarten ist ein haptisches, visuelles Multi-Projekt-System für Menschen mit vielen Ideen, Themen und Vorhaben.<br> 
+Statt Projekte in Listen, Tools oder To-do-Apps zu zerlegen, werden sie im Projektgarten als „Pflanzen“ sichtbar gemacht: Ideen dürfen keimen, Projekte wachsen, Erfolge werden geerntet und manches darf bewusst auf den Kompost.<br> <br> 
+
+Der Projektgarten verbindet Projektübersicht, Priorisierung und Reflexion in einem lebendigen System. Er arbeitet mit einer Garten-Metapher, Zyklen und klaren Ritualen – und ersetzt lineares Projektmanagement durch ein flexibles Projekt-Ökosystem.
+</p>
+<br> <br> 
+        Inklusive KI Coach!</br></br>
+        <a href="/projektgarten/" title="Projektgarten" class="btn btn-sm-xs btn-dark ">Zum Projektgarten</a>
+          </br></br>
+         <h4> Das Besondere für Multipassionierte: </h4>
+         <p> Multipassionierte denken nicht linear, sondern vernetzt. Sie haben mehrere Interessen, Rollen und Projekte gleichzeitig – und genau dafür ist der Projektgarten gemacht.<br><br>
+
+          <ul class="list-styled">
+            <li>Alles darf existieren, ohne dass alles gleichzeitig bearbeitet werden muss.</li>
+            <li>Der Projektgarten erlaubt es, Vielfalt zu ordnen, ohne sie zu beschneiden. </li>
+            <li>Er erlaubt es, alle Projekte gleichzeitig sichtbar zu machen, ohne dass sie sich gegenseitig blockieren.</li>
+            <li>Fokus entsteht durch Sichtbarkeit, nicht durch Selbstverzicht.</li>
+            <li>Wechsel zwischen Projekten wird bewusst gesteuert, nicht unterdrückt.</li>
+            <li>Er unterstützt die natürliche Dynamik von Ideen, die wachsen, blühen, ruhen oder auch mal verwelken dürfen.</li>
+            <li>Ideen gehen nicht verloren, nur weil sie gerade „nicht dran“ sind.</li>
+            <li>Er fördert den Blick für Zusammenhänge und Synergien zwischen Projekten, statt sie isoliert zu betrachten.</li>
+            <li>Er schafft Raum für Kreativität und Spontaneität, ohne die Übersicht zu verlieren.</li>
+            
+
+ <br>
+
+<b>Er unterstützt Multipassionierte dabei, ihre Energie, Zeit und Aufmerksamkeit realistisch zu steuern, Zusammenhänge zu erkennen und Entscheidungen zu treffen, die sich stimmig anfühlen – statt nur effizient zu wirken.</b>
+<br><br>
+Kurz gesagt:<br>
+Der Projektgarten ist kein Tool, das dich auf eine Sache reduziert, sondern ein System, das deine Vielseitigkeit tragfähig macht.</p>
+        <!-- Denn eines steht fest:</br> 
+         Vielseitigkeit ist ein Zukunftsskill und wenn du weißt, wie du ihn nutzen kannst, hat das für dich viele Vorteile in Zukunft.
+        Sowohl auf dem Arbeitsmarkt, als auch in deiner persönlichen Zufriedenheit!
+            </br></br>
+          <a href="https://kurse.ninjaadventures.de/ng/SUcufcdoCIDBKGOLQK6W7D" target="_blank" title="Vielseitige Menschen " class="btn btn-sm-xs btn-dark ">kostenlos einsteigen</a>
+          </br></br>
+          Der Kurs ist Teil des "Fitnessstudios für Multipassionierte"! </br>
+          Du kannst kostenlos teilnehmen und stöbern!</br></br>
+          Hier findest du demnächst mehr Kurse, Austausch und mehr rund um Selbstwert, Klarheit über deine Talente, Umsetzen und dran bleiben! Alles ganz speziell für Multipassionierte!</br> -->
+</br></br>
+         <!-- <h4>Du willst nicht in den Kurs, sondern durch die Vordertür ins Fitnessstudio eintreten?</h4></br>
+         Kein Problem, dann hier entlang. Einfach registrieren und loslegen! </br></br>
+         Offizielle Eröffnung ist Anfang August und dann wachsen wir gemeinsam, du kannst aber jetzt schon eintreten!  </br></br>
+       <a href="https://kurse.ninjaadventures.de/" target="_blank" title="Multipassionierte Menschen " class="btn btn-sm-xs btn-dark ">Fitnessstudio für Multipassionierte</a> -->
+        </p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+<!-- /about us -->
+
+
+
+<!-- about us -->
+<section class="section bg-gray" id="multipassionstudie">
+  <div class="container">
+    <div class="row">
+      <div class="col-12"> <h2 class="mb-0 text-mr-3">Multipassion Studie 2025/26 </h2> 
+        <div class="d-flex align-items-center section-title justify-content-between">
+          <!-- <div class="border-top w-100 border-primary d-none d-sm-block"></div> -->
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-top">
+      
+    
+
+      <div class="col-md-3 order-1 order-md-1 ">
+         <a href="https://forms.office.com/e/LSJ6KZauRk" title="Multipassion Studie 2025/26" >
+         
+        <img class="img-fluid w-100" src="/images/businessninja/multipassionstudie.png" alt="Multipassion Studie 2025/26"> </a></br></br></br>
+
+
+      </div>
+      <div class="col-md-9 order-2 order-md-2 ">
+        <h3>Nimm an der Studie teil und bring eine vielfältige Arbeitskultur voran!</h3>
+        <h4>Multipassion Studie – was ist das?</h4>
+        <p>Die Multipassion-Studie untersucht, wie Menschen im Arbeitsalltag lernen, Probleme lösen und ihr Potenzial einbringen – und wie gut Unternehmen dieses Potenzial tatsächlich nutzen.</br>
+        Im Fokus stehen Future Skills, Transferkompetenzen, Teamkultur, Karrierewege <b>und die Frage, wo Fähigkeiten ungenutzt bleiben</b>.</br>
+        Die Studie macht sichtbar, wie vielfältig heutige Arbeits- und Entwicklungsprofile wirklich sind – jenseits von klassischen Rollenbildern oder linearen Karrierewegen.</br>
+        <p>Ziel ist es, eine fundierte Grundlage für Arbeitsumfelder zu schaffen, in denen Menschen wirksam arbeiten können und Unternehmen zukunftsfähig bleiben.</p></br>
+        <p>Die Teilnahme ist anonym und dauert ca. 5–7 Minuten.</p>
+        <a href="https://forms.office.com/e/LSJ6KZauRk" title="Multipassion Studie 2025/26" class="btn btn-sm-xs btn-dark ">An Studie teilnehmen</a></br></br></br>
+        <h4>Das Besondere für Multipassionierte:</h4>
+        <p>Multipassionierte Menschen – also Menschen mit vielen Interessen, hoher Lernfähigkeit und vernetztem Denken – tauchen in klassischen Studien oft nur am Rand auf oder gelten als „nicht eindeutig“. Diese Studie nimmt genau diese Vielseitigkeit ernst, ohne sie zu bewerten oder zu pathologisieren.</p>
+        <p>Sie zeigt:</p>
+        <ul class="list-styled">
+          <li >wo multipassionierte Stärken echten Mehrwert schaffen,</li>
+          <li >wo sie im Arbeitskontext ausgebremst werden,</li>
+          <li >und welche Rahmenbedingungen es braucht, damit Vielfalt nicht zur Überforderung, sondern zur Ressource wird.</li>
+        </ul></br>
+        <p>Wichtig: Du musst dich nicht selbst als multipassioniert sehen, um teilzunehmen. The Vergleichbarkeit unterschiedlicher Profile ist ausdrücklich Teil des Konzepts.</p></br>
+        <h4>Wann solltest du mitmachen?</h4>
+        <p>Die Studie richtet sich an alle Angestellten – unabhängig davon, ob du dich als vielseitig oder spezialisiert empfindest, ob du Führungskraft bist oder nicht, oder in welcher Branche du arbeitest.</p>
+        <p>Mitmachen sollten alle, die daran interessiert sind, dass Talente besser erkannt werden, dass Arbeit weniger einengt und mehr ermöglicht, und dass Unternehmen lernen, Vielfalt auch innerhalb einer Person produktiv zu nutzen und nicht nur als Spezialisten innerhalb von Teams. Je breiter die Perspektiven, desto aussagekräftiger die Ergebnisse.</p>
+      
+    </div>
+  </div>
+</section>
+<!-- /about us -->
+
+
+<!-- about us -->
+<!-- <section class="section bg-gray" >
+  <div class="container">
+    <div class="row">
+      <div class="col-12"> 
+        
+        <h4 class="mb-0 text-mr-3">Speziell für Selbstständige und Multipassionierte, die voran gehen wollen </h4> 
+        <h2 class="mb-0 text-mr-3">Suchst du eine exklusive Community? </h2> 
+        <div class="d-flex align-items-center section-title justify-content-between">
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-top">
+      
+    
+
+      <div class="col-md-3 order-1 order-md-1 ">
+        <img class="img-fluid w-100" src="../multipassioncommunity/images/bild.jpg" alt="Multipassion Community"> </br></br></br>
+
+
+      </div>
+      <div class="col-md-9 order-2 order-md-2 ">
+       
+        Du suchst den direkten Austausch in einer kleinen, exclusive Community?   </br> 
+        Dann komm gerne vorbei und wir schauen, ob wir zusammen passen!</br> </br> 
+        Mehr Informationen findest du hier:
+         
+        </br></br>
+
+       
+
+        </p>
+                  
+        <a href="../multipassioncommunity/" target="_blank" title="Vielseitige Menschen Community" class="btn btn-sm-xs btn-primary ">Multipassion Community</a>
+          
+        
+      </div>
+      
+    </div>
+  </div>
+</section> -->
+<!-- /about us -->
+
+
+
+
+
+
+
+
+<!-- courses -->
+<!-- <section class="section-sm bg-white" id="section-course">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+       
+        <div class="d-flex align-items-center section-title justify-content-between">
+          <h4 class="mb-0  mr-3">Du willst mehr Informationen dazu? </h4> 
+        </div>
+      
+      <p>
+          <div class="border-top w-100 border-primary d-none d-sm-block"></div>
+          Erzähle ich dir gerne in einem kostenlosen Termin noch bevor es hier alle Informationen geben wird.
+          Hier einfach Termin auswählen und dann sehen wir uns! Ich freue mich auf dich!  </br> </br>
+            
+          <a href="https://outlook.office365.com/book/ErweckedenNinjaindir@ninjaadventures.de/" target="_blank" title="Vielseitige Menschen " class="btn btn-sm-xs btn-dark ">kostenlosen Termin buchen</a>
+          
+        </p>
+    </div>
+    </div>
+  </div></section> -->
+
+
+
+
+
+
+<!-- about us grau -->
+<section class="bg-white section">
+  <div class="container-fluid ">
+    <div class="row ">
+   
+      <div class="col-xl-4 col-lg-5 align-self-center text-center">
+        <img class="img-fluid w-50 " src="/images/family/Adriane_23_2.png" alt="banner-feature">
+      </div>
+      <div class="col-xl-7 col-lg-7">
+        <div class="row bg-white justify-content-between">
+          <div class="col-md-8">
+        <h2 class="section-title">Adriane Niepel</h2>
+        
+          <p>
+            <h6>Dipl. Informatikerin. Projektmanagerin. Agiler Coach. Systemischer Coach. OKR Master. Mutter. Kinderbuchautorin. Illustratorin.</h6></br></br>
+            <p>
+              Ich bin Expertin für agile Methoden und kreative Denkansätze, um Herausforderungen mit mehr Spaß und Eigenständigkeit zu begegnen. 
+              Seit 2012 unterstütze ich Einzelpersonen, Teams und Abteilungen dabei sich zu entwickeln und  Perspektivwechsel einzugehen, <b>frei & selbstbestimmt</b> zu <b>arbeiten & zu leben</b>. 
+              
+           </br></br>
+           Als Dipl. Informatikerin gestartet habe ich programmiert, anschließend beraten und gecoacht, Prozesse optimiert,
+           Experimente gestartet, Kinderbücher geschrieben, illustriert und vor allem eins - Perspektivwechsel gelernt.</br></br>
+           
+         
+             Kunden schätzen mich für den Fokus, die Kraft und vielseitigen Ideen, um Herausforderungen strukturiert anzugehen und den starken, fokussierten und gelassenen Ninja in ihnen zu erwecken.
+           
+            
+          </p>
+        </br></br>
+       
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /streifen about -->
+
+
+
+
+
+<!-- footer -->
+</main>
+<footer>
+  <!-- newsletter -->
+  <div class="newsletter">
+
+    <div class="container">
+    
+      <div class="row">
+        <div class="col-md-10 ml-auto bg-primary py-5 newsletter-block">
+          <h3 class="text-white"> Du hast Fragen?</h3>
+              <h3 class="text-white"> 
+                Schreib mir eine E-Mail!</h3>
+          <!-- <div class="col-12 text-center"> -->
+            <a href="mailto:adriane@ninjaAdventures.de?subject=Kontakt%20Homepage" class="btn btn-secondary">E-Mail an adriane@ninjaAdventures.de</a>
+          <!-- <form action="#">
+            <div class="input-wrapper">
+              <input type="email" class="form-control border-0" id="newsletter" name="newsletter" placeholder="Enter Your Email...">
+              <button type="submit" value="send" class="btn btn-primary">Join</button>
+            </div>
+          </form> -->
+        </div>
+      </div>
+    </div>
+  </div> 
+  <!-- footer content -->
+  <div class="footer bg-footer section border-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-sm-8 mb-5 mb-lg-0">
+          <!-- logo -->
+          <a class="logo-footer" href="/"><img class="img-fluid mb-4" src="/images/logo.png" alt="logo"></a>
+          <!-- <ul class="list-unstyled">
+            <li class="mb-2">23621 15 Mile Rd #C104, Clinton MI, 48035, New York, USA</li>
+            <li class="mb-2">+1 (2) 345 6789</li>
+            <li class="mb-2">adriane@ninjaadventures.de</li>
+          </ul> -->
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="/impressum.html">Impressum</a></li>
+            <li class="mb-3"><a class="text-color" href="/datenschutz.html">Datenschutz</a></li>
+            <!-- <li class="mb-3"><a class="text-color" title="AGB" target="_blank" href="../AGB_AdrianeNiepel.pdf">AGB</a></li> -->
+            <li class="mb-3"><a class="text-color" href="/kontakt.html">Kontakt</a></li>
+            <li class="mb-3"><a class="text-color" href="javascript:UC_UI.showSecondLayer();">Cookie-Einstellungen</a></li>
+
+          </ul>
+        </div>
+        <!-- company -->
+        <!-- <div class="col-lg-2 col-md-3 col-sm-4 col-6 mb-5 mb-md-0"> -->
+          <!-- <h4 class="text-white mb-5">COMPANY</h4> -->
+          <!-- <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="about/">Impressum</a></li>
+            <li class="mb-3"><a class="text-color" href="teacher.html">Datenschutz</a></li>
+            <li class="mb-3"><a class="text-color" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div> -->
+        <!-- links -->
+        <!-- <div class="col-lg-2 col-md-3 col-sm-4 col-6 mb-5 mb-md-0">
+          <h4 class="text-white mb-5">Partnerlinks</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="courses.html">Courses</a></li>
+            <li class="mb-3"><a class="text-color" href="event.html">Events</a></li>
+            <li class="mb-3"><a class="text-color" href="gallary.html">Gallary</a></li>
+            <li class="mb-3"><a class="text-color" href="faqs.html">FAQs</a></li>
+          </ul>
+        </div> -->
+        <!-- support -->
+        <!-- <div class="col-lg-2 col-md-3 col-sm-4 col-6 mb-5 mb-md-0">
+          <h4 class="text-white mb-5">Ninja Adventures Übersicht</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="about/">Entstehung</a></li>
+            <li class="mb-3"><a class="text-color" href="index.html#section-course">Adventure 1</a></li>
+            <li class="mb-3"><a class="text-color" href="faq.html">FAQ</a></li> -->
+            <!-- <li class="mb-3"><a class="text-color" target="about_blank" href="https://kurse.ninjaadventures.de/">Mitgliederbereich</a></li> -->
+          <!-- </ul>  -->
+          <!-- <h4 class="text-white mb-5">Empfehlungen</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="#">Agile irgendwas</a></li>
+            <li class="mb-3"><a class="text-color" href="#">Coaching tada</a></li>
+            <li class="mb-3"><a class="text-color" href="#">Gamificationzeug</a></li>
+            <li class="mb-3"><a class="text-color" href="#">Wertedings link</a></li>
+          </ul> -->
+        <!-- </div>  -->
+        <!-- support -->
+         <div class="col-lg-2 col-md-3 col-sm-4 col-6 mb-5 mb-md-0"> 
+        <!--   <h4 class="text-white mb-5">RECOMMEND</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="#">WordPress</a></li>
+            <li class="mb-3"><a class="text-color" href="#">LearnPress</a></li>
+            <li class="mb-3"><a class="text-color" href="#">WooCommerce</a></li>
+            <li class="mb-3"><a class="text-color" href="#">bbPress</a></li>
+          </ul> -->
+          <!-- <h4 class="text-white mb-5">Sharing is caring - Empfehlungen von Herzen</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="text-color" href="https://www.leadventure.de/" target="about_blank">Agile: https://www.leadventure.de/</a></li>
+            <li class="mb-3"><a class="text-color" href="https://visuellklar.ch" target="about_blank">Coaching:  https://visuellklar.ch/</a></li>
+            <li class="mb-3"><a class="text-color" href="https://romanrackwitz.de" target="about_blank">Gamification: https://romanrackwitz.de/ </a></li>
+          </ul> -->
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- copyright -->
+  <div class="copyright py-4 bg-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-7 text-sm-left text-center">
+          <p class="mb-0">Copyright
+            <script>
+              var CurrentYear = new Date().getFullYear()
+              document.write(CurrentYear)
+            </script> 
+            © Adriane Niepel</p>
+        </div>
+        <div class="col-sm-5 text-sm-right text-center">
+          <ul class="list-inline">
+            <li class="list-inline-item"><a class="d-inline-block p-2" title="LinkedIn Adriane Niepel" rel="noopener" target="_blank" href="https://de.linkedin.com/in/adriane-niepel"><i class="ti-linkedin text-primary"></i></a></li>
+              <li class="list-inline-item"><a class="d-inline-block p-2" title="Instagram Erwecke den Ninja in dir" rel="noopener" target="_blank" href="https://www.instagram.com/erwecke.den.ninja.in.dir/"><i class="ti-instagram text-primary"></i></a></li>
+            </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- /footer -->
+
+<!-- jQuery -->
+<script src="/plugins/jQuery/jquery.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="/plugins/bootstrap/bootstrap.min.js"></script>
+<!-- slick slider -->
+<script src="/plugins/slick/slick.min.js"></script>
+<!-- aos -->
+<script src="/plugins/aos/aos.js"></script>
+<!-- venobox popup -->
+<script src="/plugins/venobox/venobox.min.js"></script>
+<!-- filter -->
+<script src="/plugins/filterizr/jquery.filterizr.min.js"></script>
+<!-- google map -->
+<!-- <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBu5nZKbeK-WHQ70oqOWo-_4VmwOwKP9YQ"></script>
+<script src="plugins/google-map/gmap.js"></script> -->
+
+<!-- Main Script -->
+<script src="/js/script.js"></script>
+
+</body>
+</html>
